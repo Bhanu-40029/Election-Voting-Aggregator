@@ -9,7 +9,7 @@ public class ReportGenerator {
     // ---------------------------------------------------------
     public static void showTop3WinningMargins(List<ConstituencySummary> list) {
 
-        System.out.println("===== TOP 3 WINNING MARGINS =====");
+        System.out.println("----------TOP-3 WINNING MARGINS---------");
 
         list.stream()
             .sorted((a, b) -> b.getWinningMargin() - a.getWinningMargin())
@@ -28,7 +28,7 @@ public class ReportGenerator {
     // ---------------------------------------------------------
     public static void showPartyWiseShare(List<ConstituencySummary> list) {
 
-        System.out.println("===== PARTY-WISE TOTAL VOTE SHARE =====");
+        System.out.println("---------- PARTY-WISE TOTAL VOTE SHARE -----------");
 
         Map<String, Integer> partyTotals = new HashMap<>();
         int grandTotal = 0;
@@ -58,7 +58,7 @@ public class ReportGenerator {
     // ---------------------------------------------------------
     public static void showTurnout(List<ConstituencySummary> list) {
 
-        System.out.println("===== TURNOUT PERCENTAGE =====");
+        System.out.println("--> TURNOUT PERCENTAGE <--");
 
         for (ConstituencySummary cs : list) {
 

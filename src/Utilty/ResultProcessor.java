@@ -37,7 +37,7 @@ public abstract class ResultProcessor extends AbstractProcessor {
 
                 // STRICT validation
                 if (parts.length != 5) {
-                    System.out.println("Skipping line " + lineNo + " (Expected 5 columns): " + line);
+                    System.out.println("Skipping line " + lineNo + " Expected 5 columns: " + line);
                     continue;
                 }
 
@@ -71,7 +71,7 @@ public abstract class ResultProcessor extends AbstractProcessor {
             throw new MalformedVoteRowException("File error: " + e.getMessage());
         }
 
-        System.out.println(" Total rows loaded: " + results.size());
+        System.out.println("Total rows loaded: " + results.size());
         return results;
     }
 
@@ -149,7 +149,7 @@ public abstract class ResultProcessor extends AbstractProcessor {
 
         // Find overall winner
         String finalWinner = null;
-        int maxWins = -1;
+        int maxWins = 0;
 
         for (Map.Entry<String, Integer> e : partyWins.entrySet()) {
             if (e.getValue() > maxWins) {
@@ -158,7 +158,7 @@ public abstract class ResultProcessor extends AbstractProcessor {
             }
         }
 
-        System.out.println("===== OVERALL STATE SUMMARY =====");
+        System.out.println("---->>------>>> OVERALL STATE SUMMARY <<<------<<----");
         System.out.println("Overall Winner: " + finalWinner);
         System.out.println("Constituencies Won: " + maxWins);
 

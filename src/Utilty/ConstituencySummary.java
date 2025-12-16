@@ -49,11 +49,11 @@ public class ConstituencySummary {
     }
     
 
-    // ---------- NEW: Compute Winner & Margin ----------
+    // ----------Compute Winner & Margin----------
     private void computeWinner() {
         String winner = null;
-        int maxVotes = -1;
-        int secondMax = -1;
+        int maxVotes = 0;
+        int secondMax = 0;
 
         for (Map.Entry<String, Integer> entry : totalVotes.entrySet()) {
             int votes = entry.getValue();

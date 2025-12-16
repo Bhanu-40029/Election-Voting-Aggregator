@@ -4,7 +4,7 @@ import Exceptions.DuplicateBoothEntryException;
 public abstract class AbstractProcessor {
 	 protected Validator validator;
 
-	    public AbstractProcessor(Validator validator) {
+	   public AbstractProcessor(Validator validator) {
 	        this.validator = validator;
 	    }
 
